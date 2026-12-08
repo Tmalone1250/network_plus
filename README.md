@@ -4,10 +4,11 @@ Hands-on network engineering and security labs built while preparing for the **C
 
 These are **Cisco Packet Tracer simulations**, not production deployments. Each lab emphasizes architecture, configuration, verification, and troubleshooting evidence so another learner or recruiter can understand and reproduce the work.
 
-## Completed labs
+## Engineering labs
 
 | Lab | Focus | Platform | Status |
 | --- | --- | --- | --- |
+| [LAB-001 — Alchemy Guild Corporate Campus Network](labs/LAB-001-Alchemy-Guild-Campus/README.md) | Enterprise campus, VLANs, SVIs, OSPF, DNS, baseline audit | Cisco Packet Tracer | In development; Main HQ audited |
 | [LAB-002 — VLAN Segmentation & Inter-VLAN Routing](labs/LAB-002-VLAN-Segmentation/README.md) | VLAN 10/20, IEEE 802.1Q trunking, native VLAN 99, SVIs, Layer 3 routing, troubleshooting | Cisco Packet Tracer | Completed; tested |
 
 ## Evidence-driven lab format
@@ -21,7 +22,7 @@ Every lab documents:
 
 ## About the projects
 
-The first lab validates communication **within** each department while VLAN segmentation is in place, then enables inter-VLAN communication through switched virtual interfaces (SVIs) on a Cisco 3560 multilayer switch. The exercise includes diagnosing absent VLAN database entries and a native-VLAN mismatch.
+LAB-002 validates communication **within** each department while VLAN segmentation is in place, then enables inter-VLAN communication through switched virtual interfaces (SVIs) on a Cisco 3560 multilayer switch. The exercise includes diagnosing absent VLAN database entries and a native-VLAN mismatch.
 
 See [LAB-002's case study](labs/LAB-002-VLAN-Segmentation/README.md) for the topology and verified outcomes.
 
