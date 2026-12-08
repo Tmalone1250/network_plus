@@ -12,4 +12,16 @@ Five addressed SVIs up/up; five active trunks; five gateway reachability tests p
 
 See [inventory and evidence](evidence/baseline-verification.md), [audit](audits/baseline-technical-audit.md), [roadmap](ROADMAP.md), [security](SECURITY.md) and [changelog](CHANGELOG.md).
 
-The public Packet Tracer artifact and original topology screenshots are pending upload. No claim of campus-wide connectivity, failover or security enforcement is made.
+## Public artifacts
+
+[Download sanitized Packet Tracer project](packet-tracer/LAB-001_Campus_v0.1.0_Public.pkt)
+
+### Logical topology
+![Logical campus topology](evidence/alchemy_guild_campus.png)
+
+### Physical topology
+![Physical campus topology](evidence/alchemy_guild_campus_physical.png)
+
+The diagrams depict the intended campus, not proof that all links or buildings are operational.
+
+ No claim of campus-wide connectivity, failover or security enforcement is made.
