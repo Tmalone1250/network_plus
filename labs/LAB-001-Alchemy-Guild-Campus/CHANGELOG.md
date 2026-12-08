@@ -6,4 +6,4 @@
 - Recorded twelve audit findings.
 - Removed personal enable secret from public copy; operator reviewed remaining devices and confirmed final checklist.
 - No functional remediation. Other buildings remain unfinished.
-- Public binary and topology image upload pending.
+- Public sanitized Packet Tracer binary and both topology images published; repository paths verified.
