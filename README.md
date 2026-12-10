@@ -12,6 +12,8 @@ These are **Cisco Packet Tracer simulations**, not production deployments. Each 
 | [LAB-002 — VLAN Segmentation & Inter-VLAN Routing](labs/LAB-002-VLAN-Segmentation/README.md) | VLAN 10/20, IEEE 802.1Q trunking, native VLAN 99, SVIs, Layer 3 routing, troubleshooting | Cisco Packet Tracer | Completed; tested |
 | [LAB-003 — OSPF Fundamentals](labs/LAB-003-OSPF-Fundamentals/README.md) | Single-area OSPF, /30 transit, passive interfaces, DR/BDR, dynamic routes | Cisco Packet Tracer | Tested; artifact pending |
 
+| [LAB-004 — Extended ACLs & Network Access Control](labs/LAB-004-Extended-ACLs/README.md) | Restricted trunks, extended IPv4 ACLs, protocol filtering, troubleshooting | Cisco Packet Tracer | Functionally validated; artifacts pending |
+
 ## Evidence-driven lab format
 
 Every lab documents:
@@ -29,7 +31,7 @@ See [LAB-002's case study](labs/LAB-002-VLAN-Segmentation/README.md) for the top
 
 ## Planned learning areas
 
-Link aggregation and spanning tree, inter-VLAN access control lists, advanced dynamic routing and convergence, and network telemetry/monitoring. Planned labs will not be marked complete until implemented and validated.
+Link aggregation and spanning tree, advanced access control, advanced dynamic routing and convergence, and network telemetry/monitoring. Planned labs will not be marked complete until implemented and validated.
 
 ## Portfolio
 
