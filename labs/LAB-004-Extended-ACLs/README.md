@@ -1,6 +1,6 @@
 # LAB-004 — Extended ACLs & Network Access Control
 
-**Platform:** Cisco Packet Tracer | **Date:** December 9, 2026 | **Status:** Functional validation complete; artifacts pending upload; reboot persistence unverified.
+**Platform:** Cisco Packet Tracer | **Date:** December 9, 2026 | **Status:** Functional validation complete; artifacts published; reboot persistence unverified.
 
 ## Objective
 Implement departmental VLAN segmentation, restricted trunks, inter-VLAN routing and protocol-specific IPv4 access control. Establish a working baseline before applying a restrictive HR policy.
@@ -43,7 +43,10 @@ The attachment command was issued, but interface reporting did not show the ACL.
 - [Troubleshooting](troubleshooting.md)
 
 ## Artifacts
-Planned: evidence/topology.png and packet-tracer/LAB-004_Extended_ACL_Network_Access_Control.pkt. Upload and confidentiality review pending. This is an educational simulation, not a production deployment. Evidence is operator-provided; independent simulator execution was not performed.
+- [Topology screenshot](evidence/topology.png)
+- [Packet Tracer project](packet-tracer/LAB-004-Extended_ALCs_and_NACs.pkt)
+
+Both artifacts are published on main. Repository file metadata verified; binary confidentiality and simulator execution were not independently inspected. This is an educational simulation, not a production deployment. Evidence is operator-provided; independent simulator execution was not performed.
 
 ## Related work
 Builds on [LAB-002](../LAB-002-VLAN-Segmentation/README.md) and informs future campus hardening in [LAB-001](../LAB-001-Alchemy-Guild-Campus/README.md).
