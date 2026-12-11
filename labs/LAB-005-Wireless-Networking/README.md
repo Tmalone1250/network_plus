@@ -33,4 +33,9 @@ Two automatic DHCP leases observed; six baseline connectivity tests reported suc
 - [Troubleshooting](troubleshooting.md)
 
 ## Artifacts
-Packet Tracer project and topology image pending upload. Review the project for credentials before publication.
+![Logical topology](evidence/topology.png)
+
+- [Download Packet Tracer project](packet-tracer/LAB-005_Wireless_Networking_and_Security.pkt)
+- [Topology screenshot](evidence/topology.png)
+
+Artifacts published. Binary credential inspection has not been independently performed.
