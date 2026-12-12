@@ -13,6 +13,7 @@ These are **Cisco Packet Tracer simulations**, not production deployments. Each 
 | [LAB-003 — OSPF Fundamentals](labs/LAB-003-OSPF-Fundamentals/README.md) | Single-area OSPF, /30 transit, passive interfaces, DR/BDR, dynamic routes | Cisco Packet Tracer | Completed; artifacts published |
 | [LAB-004 — Extended ACLs & Network Access Control](labs/LAB-004-Extended-ACLs/README.md) | Restricted trunks, extended IPv4 ACLs, protocol filtering, troubleshooting | Cisco Packet Tracer | Functionally validated; artifacts published |
 | [LAB-005 — Wireless Networking & Security](labs/LAB-005-Wireless-Networking/README.md) | WPA2/AES, wireless VLANs, DHCP, extended ACLs | Cisco Packet Tracer | Functionally validated; artifacts published |
+| [LAB-006 — DHCP Relay & Centralized Network Services](labs/LAB-006_DHCP_Relay_and_Centralized_Network_Services/README.md) | Centralized DHCP/DNS, relay, negative testing, IOS troubleshooting | Cisco Packet Tracer | Functionally validated; artifacts published |
 
 ## Evidence-driven lab format
 
