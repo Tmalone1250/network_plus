@@ -87,6 +87,6 @@ SW-CORE `show spanning-tree` identifies itself as root for VLANs 10, 20 and 99, 
 
 ## Outstanding evidence
 
-- Final .pkt and topology image upload, final save/reopen verification.
+- Final saved-file reopen/persistence verification. The [Packet Tracer project](../packet-tracer/LAB-007_Layer_2_Security_and_Switch_Hardening.pkt) and [topology screenshot](topology.png) are included; binary execution was not independently tested.
 - Independent knowledge assessment.
 - No independent packet capture, real hardware validation, or time-correlated persistent syslog; timestamps were disabled in the supplied configuration.
