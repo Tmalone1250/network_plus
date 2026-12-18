@@ -10,7 +10,9 @@ Build and harden a small routed departmental network, compare all three port-sec
 
 [Verification evidence](evidence/verification.md) · [Troubleshooting](troubleshooting.md)
 
-The final Packet Tracer project and topology screenshot are pending upload from the learner's workstation.
+![LAB-007 topology](evidence/topology.png)
+
+[Packet Tracer project](packet-tracer/LAB-007_Layer_2_Security_and_Switch_Hardening.pkt) · [Topology screenshot](evidence/topology.png)
 
 ## Architecture
 
