@@ -5,7 +5,7 @@
 - Configured secondary /30 routed uplink and OSPF with Campus2; verified two FULL adjacencies and route propagation.
 - Diagnosed unintended core-to-core connectivity through unconfigured building switches; renamed SW-Tech.
 - Verified DEV-PC reachability to Campus1 loopback; failover, Admin/Tech remediation and DNS remain pending.
-- Published routing evidence only; historical v0.1.0 artifacts retained.
+- Published routing evidence, five switch configuration exports, and the operator-uploaded v0.2.0 Packet Tracer routing checkpoint; historical v0.1.0 artifacts retained. Binary repository availability verified; no independent simulator or credential inspection.
 
 ## v0.1.0 — 2026-12-07
 - Documented original Main HQ topology, addressing, trunking, SVIs, OSPF, PVST and DNS.
