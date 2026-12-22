@@ -22,6 +22,10 @@ See [routing checkpoint evidence](evidence/routing-remediation-2026-12-21.md) an
 
 [Download historical v0.1.0 sanitized Packet Tracer project](packet-tracer/LAB-001_Campus_v0.1.0_Public.pkt)
 
+### v0.2.0 routing checkpoint switch exports
+
+[Five multilayer switch running configurations](configurations/v0.2.0/): MainHQ, Campus1, Campus2, Admin and Tech. Operator-provided CLI exports reviewed for visible credentials; none observed. Admin and Tech configurations reflect unfinished building routing. Campus1 export includes a successful `copy run start`; startup persistence on the remaining devices is not evidenced by these running-config exports. No updated Packet Tracer binary has been provided.
+
 ### Logical topology
 ![Logical campus topology](evidence/alchemy_guild_campus.png)
 
