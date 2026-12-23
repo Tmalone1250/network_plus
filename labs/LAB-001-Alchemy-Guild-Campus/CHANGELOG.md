@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.0 — 2026-12-22 (in development)
+- Converted Admin and Tech Annex campus uplinks to separate routed /30 links; six unique FULL core-to-leaf adjacencies observed in area 0.
+- Added/advertised /32 loopbacks across all five multilayer switches; aligned MainHQ router ID with its loopback.
+- Verified Admin and Tech learned HQ department prefixes with two equal-cost next hops; confirmed remote loopback and gateway reachability.
+- Controlled Tech primary-link outage retained reachability through Campus2; restoration produced a FULL adjacency log. Full post-restoration ECMP snapshot and convergence timing remain pending.
+- Included five current running-config exports and linked the uploaded v0.3.0 Packet Tracer project. Historical artifacts retained.
+- Departmental access networks, DNS, wireless and security controls remain in development.
+
 ## v0.2.0 — 2026-12-21 (in progress)
 - Corrected MainHQ primary /30 transit addressing and subnet mask; established Campus1 OSPF adjacency.
 - Configured secondary /30 routed uplink and OSPF with Campus2; verified two FULL adjacencies and route propagation.
