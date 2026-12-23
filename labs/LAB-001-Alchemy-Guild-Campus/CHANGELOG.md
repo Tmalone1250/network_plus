@@ -6,6 +6,7 @@
 - Verified Admin and Tech learned HQ department prefixes with two equal-cost next hops; confirmed remote loopback and gateway reachability.
 - Controlled Tech primary-link outage retained reachability through Campus2; restoration produced a FULL adjacency log. Full post-restoration ECMP snapshot and convergence timing remain pending.
 - Included five current running-config exports and linked the uploaded v0.3.0 Packet Tracer project. Historical artifacts retained.
+- Added revised physical campus screenshot showing interbuilding cabling and operator-reported device placement cleanup; preserved historical topology imagery.
 - Departmental access networks, DNS, wireless and security controls remain in development.
 
 ## v0.2.0 — 2026-12-21 (in progress)

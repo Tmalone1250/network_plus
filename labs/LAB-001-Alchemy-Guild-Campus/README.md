@@ -39,6 +39,8 @@ See [campus routing and failover evidence](evidence/campus-ospf-2026-12-22.md), 
 ![Logical campus topology](evidence/alchemy_guild_campus.png)
 
 ### Physical topology
-![Physical campus topology](evidence/alchemy_guild_campus_physical.png)
+![Physical campus topology — v0.3.0](evidence/alchemy_guild_campus_physical_v0.3.0.webp)
 
-The topology diagrams remain historical artifacts depicting the intended campus. The verified checkpoint covers routed backbone operation and controlled link failover, not complete campus endpoint connectivity, security enforcement, measured convergence or production readiness.
+Updated operator-provided Packet Tracer physical view (2026-12-22): Main HQ, Admin and Tech Annex are shown in their corresponding building locations, with interbuilding backbone cabling visible. The operator reports reorganizing devices into their respective buildings. This view illustrates physical placement, not the six individual logical routed links or their operational state.
+
+[Historical v0.1.0 physical topology](evidence/alchemy_guild_campus_physical.png). The logical topology image remains historical. The verified checkpoint covers routed backbone operation and controlled link failover, not complete campus endpoint connectivity, security enforcement, measured convergence or production readiness.
